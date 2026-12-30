@@ -238,7 +238,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
     // Avance automático a la landing para quien no toca el botón.
     // Pon AUTO_REDIRECT_MS = 0 para desactivarlo. Si la persona toca el video/sonido, se cancela.
     (function () {
-      const AUTO_REDIRECT_MS = 9000;
+      const AUTO_REDIRECT_MS = 0;
       if (!AUTO_REDIRECT_MS) return;
       const t = setTimeout(redirectToIframeUrl, AUTO_REDIRECT_MS);
       const stop = () => clearTimeout(t);
